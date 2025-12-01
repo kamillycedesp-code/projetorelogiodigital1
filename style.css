@@ -1,0 +1,70 @@
+
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Coda:wght@400;800&family=Noticia+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    
+}
+
+body{
+
+    background: url(https://harus.ind.br/wp-content/uploads/2023/02/5-praias-brasileiras.jpg) no-repeat center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+}
+
+.relogio{
+    display: flex;
+    gap: 30px;
+    background-color: #56555545;
+    padding: 20px 40px;
+    border-radius: 10px;
+     font-family: "Coda", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  padding: 2rem;
+  box-shadow:  10px 10px 12px rgb(24, 24, 24)
+}
+
+.relogio div{
+    background: #222;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    min-width: 80px;
+    padding: 1.9rem;
+
+    
+}
+
+.relogio span{
+    display: block;
+    font-size: 2rem;
+}
+
+.tempo{
+    font-size: 0.8rem;
+    color: #fff;
+}
+
+@media(max-width:500px){
+
+    .relogio{
+        /* background-color: aliceblue; */
+        width: 90%;
+        flex-direction: column;
+}
+
+.relogio div{
+    margin: 1.5rem 0;
+    padding-bottom: 2rem;
+}
